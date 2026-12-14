@@ -1,17 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<!--
-  Home provisoria de pagina unica. Fontes de cada texto e contato: LEIA-ME.md (mesma pasta).
-  Campos marcados CONFIRMAR precisam do OK do Joao antes de publicar.
--->
-<!-- Google Tag Manager (mesmo conteiner de hoje: GTM-P72FB6FP; fonte: refazer-site/INVENTARIO.md linha 18) -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-P72FB6FP');</script>
-<!-- Fim do Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARPE Indústria Eletrônica | Relés automotivos e industriais desde 1995</title>
@@ -20,12 +14,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://arpe.com.br/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="ARPE Indústria Eletrônica">
 <meta property="og:description" content="Relés automotivos e industriais, fabricação 100% nacional desde 1995.">
 <meta property="og:url" content="https://arpe.com.br/">
-<meta property="og:image" content="https://arpe.com.br/assets/logo-arpe.png">
+<meta property="og:image" content="https://arpe.com.br/assets/logo-arpe-topo.png">
 <meta name="theme-color" content="#002449">
 <script type="application/ld+json">
 {
@@ -34,7 +29,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "name": "ARPE Indústria Eletrônica",
   "legalName": "Arpe Indústria Eletrônica Ltda",
   "url": "https://arpe.com.br/",
-  "logo": "https://arpe.com.br/assets/logo-arpe.png",
+  "logo": "https://arpe.com.br/assets/logo-arpe-topo.png",
   "foundingDate": "1995",
   "email": "contato@arpe.com.br",
   "telephone": "+55-11-2942-8087",
@@ -58,77 +53,189 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <style>
+@font-face{font-family:"Roboto";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/roboto-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
-  --azul:#002449;--azul2:#0b3f86;--amarelo:#f5b301;--vermelho:#d6262e;
-  --cinza:#e0e6eb;--fundo:#f5f7f9;--texto:#1d2733;--suave:#56626f;--branco:#fff;
-  --raio:12px;--max:1120px;
+  --primaria:#002449;--primaria2:#003061;--ouro:#D19900;--vermelho:#ED3237;--vermelho2:#ef484e;
+  --cinza:#E0E6EB;--claro:#EFF2F5;--texto:#576675;--branco:#FFFFFF;
+  --max:1280px;--sombra:0 4px 18px rgba(0,36,73,.10);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--branco);line-height:1.55;font-size:16px}
+body{margin:0;font-family:"Roboto",Sans-serif;font-size:16px;font-weight:400;color:var(--texto);background:#fff;line-height:1.6}
 img{max-width:100%;height:auto;display:block}
-a{color:var(--azul2)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
-.pular{position:absolute;left:-999px;top:0;background:var(--azul);color:#fff;padding:10px 14px;z-index:10}
+a{color:var(--primaria)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Roboto",Sans-serif;color:var(--primaria);margin:0}
+.pular{position:absolute;left:-999px;top:0;background:var(--primaria);color:#fff;padding:10px 14px;z-index:20}
 .pular:focus{left:8px;top:8px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-.aviso{background:var(--azul);color:#fff;font-size:.92rem;text-align:center;padding:8px 20px}
-header.topo{border-bottom:1px solid var(--cinza);background:#fff}
-header.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
-header.topo img{width:160px}
-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;color:var(--azul);font-weight:600;font-size:.95rem}
-nav a:hover{text-decoration:underline}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;border:2px solid transparent;font-size:1rem}
-.btn-wa{background:#1f8f4e;color:#fff}
-.btn-wa:hover{background:#18723e}
-.btn-sec{background:#fff;color:var(--azul);border-color:var(--azul)}
-.btn-sec:hover{background:var(--cinza)}
-.hero{background:linear-gradient(135deg,var(--azul) 0%,var(--azul2) 100%);color:#fff;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-80px;top:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.35),rgba(245,179,1,0) 70%)}
-.hero .wrap{padding-top:56px;padding-bottom:56px;position:relative;z-index:1}
-.selo{display:inline-block;background:var(--amarelo);color:var(--azul);font-weight:800;font-size:.85rem;padding:4px 12px;border-radius:999px;letter-spacing:.02em}
-.hero h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;margin:14px 0 12px;max-width:820px}
-.hero p{font-size:1.1rem;max-width:680px;margin:0 0 24px;color:#e6edf5}
-.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn-sec{background:transparent;color:#fff;border-color:#fff}
-.hero .btn-sec:hover{background:rgba(255,255,255,.12)}
-section{padding:56px 0}
-section.cinza{background:var(--fundo)}
-h2{color:var(--azul);font-size:clamp(1.4rem,3vw,2rem);margin:0 0 8px}
-.sub{color:var(--suave);margin:0 0 28px;max-width:720px}
-.linhas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.cartao{background:#fff;border:1px solid var(--cinza);border-radius:var(--raio);padding:24px}
-.cartao h3{margin:0 0 6px;color:var(--azul);font-size:1.2rem}
-.cartao h4{margin:16px 0 6px;font-size:1rem;color:var(--texto)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+.aviso{background:var(--primaria);color:#E0E6EB;font-size:.88rem;text-align:center;padding:7px 20px}
+
+.topo{background:#fff;box-shadow:0 2px 10px rgba(0,36,73,.06);position:relative;z-index:5}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:96px}
+.topo .marca img{width:210px;height:auto}
+.menu ul{list-style:none;margin:0;padding:0;display:flex;gap:6px 26px;flex-wrap:wrap}
+.menu a{text-decoration:none;color:var(--texto);font-size:15px;font-weight:400;padding:6px 0;display:inline-block}
+.menu a:hover{color:var(--primaria)}
+.menu li:first-child a{color:var(--primaria);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;border-radius:6px;padding:14px 32px;border:2px solid transparent;line-height:1.2;cursor:pointer}
+.btn-vermelho{background:var(--vermelho);color:#fff}
+.btn-vermelho:hover{background:var(--vermelho2)}
+.btn-contorno{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-contorno:hover{background:rgba(255,255,255,.08)}
+.btn-azul{background:var(--primaria);color:#fff}
+.btn-azul:hover{background:var(--primaria2)}
+.btn-pequeno{font-size:15px;font-weight:500;padding:11px 22px}
+.menu-celular{display:none}
+
+.hero{background:linear-gradient(90deg,#002449 0,#003061 100%);color:#fff;position:relative;padding:70px 0 120px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-60px;height:110px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .wrap{display:flex;gap:48px;align-items:center;position:relative;z-index:1}
+.hero .texto{flex:1 1 50%}
+.selo{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);color:#fff;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px}
+.selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ouro)}
+.hero h1{color:#fff;font-size:3em;font-weight:700;line-height:1.15;margin:20px 0 18px}
+.hero h1 span{color:var(--ouro)}
+.hero .lead{font-size:1.3em;color:#E0E6EB;margin:0 0 18px;line-height:1.45}
+.hero .apoio{font-size:1em;color:#cfd8e2;margin:0 0 30px;line-height:1.7}
+.hero .acoes{display:flex;gap:18px;flex-wrap:wrap}
+.hero .nota{font-size:.85em;color:rgba(224,230,235,.55);margin:22px 0 0}
+.hero .vitrine{flex:1 1 50%;background:rgba(255,255,255,.06);border-radius:16px;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.hero .vitrine figure{margin:0;background:#fff;border-radius:12px;padding:10px;text-align:center}
+.hero .vitrine figcaption{color:var(--primaria);font-size:.8em;font-weight:500;margin-top:4px}
+
+section{padding:80px 0}
+.claro{background:var(--claro)}
+.cinza{background:var(--cinza)}
+.escuro{background:var(--primaria);color:#E0E6EB}
+.centro{text-align:center}
+.etiqueta{display:inline-block;font-size:.9em;font-weight:500;padding:6px 20px;border-radius:999px;margin-bottom:14px}
+.et-vermelho{background:#ed323733;color:var(--vermelho)}
+.et-ouro{background:#d199001A;color:var(--ouro)}
+.et-cinza{background:var(--cinza);color:var(--primaria)}
+.et-escura{background:rgba(255,255,255,.1);color:var(--ouro)}
+h2{font-size:2.6em;font-weight:700;line-height:1.2;margin-bottom:12px}
+.escuro h2{color:#fff}
+.sub{font-size:1.2em;color:var(--texto);margin:0 auto 44px;max-width:860px}
+.escuro .sub{color:#fff}
+
+.linhas{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;text-align:left}
+.cartao{background:#fff;border-radius:12px;box-shadow:var(--sombra);padding:28px}
+.cartao h3{font-size:1.5em;font-weight:700;margin-bottom:6px}
+.cartao h4{margin:18px 0 8px;font-size:1em;color:var(--primaria);font-weight:700}
 .tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
-.tags li{background:var(--fundo);border:1px solid var(--cinza);border-radius:999px;padding:4px 12px;font-size:.9rem}
-.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
-.fotos figure{margin:0;background:#fff;border:1px solid var(--cinza);border-radius:10px;padding:8px;text-align:center}
-.fotos figcaption{font-size:.8rem;color:var(--suave);margin-top:4px}
-.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
-.cert{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
-.cert span{background:#fff;border:2px solid var(--azul);color:var(--azul);font-weight:800;border-radius:10px;padding:10px 16px}
-.contato{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.contato .cartao p{margin:4px 0}
-.contato .rot{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--suave);font-weight:700;margin:0 0 6px}
-.contato a{font-weight:700;word-break:break-word}
-.baixar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer{background:var(--azul);color:#cfd9e4;padding:28px 0;font-size:.9rem}
-footer a{color:#fff}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){
-  nav{width:100%}
-  nav ul{gap:12px 16px}
-  .hero .wrap{padding-top:40px;padding-bottom:40px}
-  .fotos{grid-template-columns:repeat(3,1fr);gap:8px}
-  .acoes .btn{width:100%;justify-content:center}
-  section{padding:40px 0}
+.tags li{background:var(--claro);color:var(--primaria);border-radius:999px;padding:5px 14px;font-size:.9em;font-weight:500}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.fotos figure{margin:0;border:1px solid var(--cinza);border-radius:12px;overflow:hidden;background:#fff}
+.fotos figure img{padding:10px}
+.fotos figcaption{border-top:1px solid var(--cinza);color:var(--primaria);font-weight:700;font-size:.9em;padding:8px 10px}
+
+.difs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;text-align:left}
+.dif{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px}
+.icone{flex:0 0 46px;height:46px;border-radius:8px;background:var(--ouro);color:var(--primaria);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1em}
+.dif h3{color:#fff;font-size:1.1em;font-weight:700;margin-bottom:4px}
+.dif p{margin:0;color:#E0E6EB;font-size:.95em;line-height:1.5}
+.certs{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.certs div{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:10px 18px;text-align:left}
+.certs strong{display:block;color:#fff;font-size:1em}
+.certs span{font-size:.85em;color:#E0E6EB}
+.certs div::before{content:"";width:14px;height:14px;border:3px solid var(--ouro);border-radius:50%}
+
+.cats{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.cat{width:360px;max-width:100%;border-radius:12px;padding:28px;text-align:left;box-shadow:var(--sombra);background:#fff}
+.cat.destaque{background:var(--primaria)}
+.cat .doc{width:46px;height:46px;border-radius:8px;background:var(--cinza);display:flex;align-items:center;justify-content:center;color:var(--primaria);font-weight:800;font-size:.8em;margin-bottom:16px}
+.cat.destaque .doc{background:rgba(255,255,255,.1);color:#fff}
+.cat h3{font-size:1.4em;margin-bottom:8px}
+.cat.destaque h3{color:#fff}
+.cat p{margin:0 0 18px}
+.cat.destaque p{color:#E0E6EB}
+.cat .btn{width:100%}
+.cat.destaque .btn{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.cat.destaque .btn:hover{background:rgba(255,255,255,.08)}
+.cat small{display:block;text-align:center;margin-top:10px;font-size:.8em}
+.cat.destaque small{color:#cfd8e2}
+
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1000px;margin:0 auto 44px;position:relative}
+.passos::before{content:"";position:absolute;top:38px;left:17%;right:17%;height:2px;background:#c5ced7}
+.passo{text-align:center;position:relative}
+.passo .bola{width:76px;height:76px;border-radius:50%;background:var(--primaria);color:#fff;font-size:1.6em;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.passo .pilula{display:inline-block;background:var(--ouro);color:var(--primaria);font-weight:700;font-size:.9em;padding:5px 20px;border-radius:999px;margin-bottom:10px}
+.passo h3{font-size:1.15em;margin-bottom:6px}
+.passo p{margin:0;font-size:.95em}
+.caixa-comprar{background:#fff;border-radius:12px;box-shadow:var(--sombra);max-width:520px;margin:0 auto;padding:28px;text-align:center}
+.caixa-comprar h3{font-size:1.1em;margin-bottom:16px}
+.caixa-comprar .acoes{display:flex;flex-direction:column;gap:12px}
+
+.contato{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.contato h2{text-align:left}
+.contato .sub{margin:0 0 30px;text-align:left}
+.itens{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px}
+.itens li{display:flex;gap:16px;align-items:flex-start}
+.itens .icone{background:var(--cinza);color:var(--primaria);font-size:.75em}
+.itens strong{display:block;color:var(--primaria);font-size:1em}
+.itens p{margin:2px 0 0;font-size:.95em}
+.itens a{color:var(--texto)}
+.itens a:hover{color:var(--primaria)}
+.cartao-contato{background:#fff;border-radius:12px;box-shadow:0 6px 28px rgba(0,36,73,.14);padding:32px}
+.cartao-contato h3{font-size:1.3em;margin-bottom:8px}
+.cartao-contato p{margin:0 0 20px}
+.cartao-contato .acoes{display:flex;flex-direction:column;gap:12px}
+.btn-claro{background:var(--claro);color:var(--primaria)}
+.btn-claro:hover{background:var(--cinza)}
+
+footer{background:var(--primaria);color:#E0E6EB;padding:56px 0 0;font-size:.95em}
+.rodape{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px}
+.rodape .logo-claro{background:#fff;border-radius:8px;padding:10px 14px;display:inline-block;margin-bottom:16px}
+.rodape .logo-claro img{width:170px}
+.rodape p{margin:0;color:#E0E6EB;line-height:1.6}
+.rodape h3{color:#fff;font-size:1.1em;font-weight:700;margin-bottom:16px}
+.rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.rodape a{color:#9aa9b8;text-decoration:none}
+.rodape a:hover{color:#fff}
+.base{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#9aa9b8;font-size:.85em}
+.base a{color:#9aa9b8}
+
+@media (max-width:1024px){
+  .wrap{padding:0 24px}
+  .menu ul{gap:6px 16px}
+  .hero h1{font-size:2.4em}
+  .rodape{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .menu-largo,.topo .btn-vermelho{display:none}
+  .menu-celular{display:block}
+  .menu-celular summary{list-style:none;cursor:pointer;background:var(--claro);color:var(--primaria);font-weight:700;border-radius:6px;padding:10px 16px}
+  .menu-celular summary::-webkit-details-marker{display:none}
+  .menu-celular ul{list-style:none;margin:0;padding:8px 0 0;position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 10px 20px rgba(0,36,73,.12)}
+  .menu-celular li a{display:block;padding:14px 24px;color:var(--primaria);text-decoration:none;border-top:1px solid var(--cinza)}
+  .topo .wrap{position:relative;min-height:80px}
+  .topo .marca img{width:170px}
+  .hero{padding:50px 0 100px}
+  .hero .wrap{flex-direction:column;gap:36px}
+  .hero .texto{text-align:left}
+  .hero h1{font-size:2em}
+  .hero .lead{font-size:1.15em}
+  .hero .acoes .btn{width:100%}
+  .hero .vitrine{width:100%;padding:14px;gap:10px}
+  section{padding:56px 0}
+  h2{font-size:2em}
+  .sub{font-size:1.05em;margin-bottom:32px}
+  .linhas,.difs,.contato{grid-template-columns:1fr}
+  .contato{gap:36px}
+  .passos{grid-template-columns:1fr;gap:30px}
+  .passos::before{display:none}
+}
+@media (max-width:520px){
+  .wrap{padding:0 20px}
+  .fotos{gap:8px}
+  .fotos figcaption{font-size:.78em;padding:6px}
+  .rodape{grid-template-columns:1fr}
+  .cartao,.cartao-contato,.cat{padding:22px}
 }
 </style>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P72FB6FP" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
@@ -136,36 +243,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header class="topo">
   <div class="wrap">
-    <a href="https://arpe.com.br/" aria-label="ARPE, página inicial"><img src="assets/logo-arpe.png" width="180" height="58" alt="ARPE Gerando Tecnologia"></a>
-    <nav aria-label="Seções da página">
+    <a class="marca" href="https://arpe.com.br/" aria-label="ARPE, página inicial"><img src="assets/logo-arpe-topo.png" width="323" height="107" alt="ARPE Gerando Tecnologia"></a>
+    <nav class="menu menu-largo" aria-label="Seções da página">
       <ul>
         <li><a href="#produtos">Produtos</a></li>
         <li><a href="#qualidade">Qualidade</a></li>
         <li><a href="#catalogos">Catálogos</a></li>
-        <li><a href="#onde-comprar">Onde comprar</a></li>
-        <li><a href="#contato">Fale com a gente</a></li>
+        <li><a href="#onde-comprar">Onde Comprar</a></li>
+        <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
+    <a class="btn btn-vermelho btn-pequeno" href="#contato">Fale Conosco</a>
+    <details class="menu-celular">
+      <summary aria-label="Abrir o menu">Menu</summary>
+      <nav aria-label="Seções da página no celular">
+        <ul>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#qualidade">Qualidade</a></li>
+          <li><a href="#catalogos">Catálogos</a></li>
+          <li><a href="#onde-comprar">Onde Comprar</a></li>
+          <li><a href="#contato">Fale Conosco</a></li>
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>
 
 <main id="conteudo">
 <section class="hero" aria-labelledby="titulo">
   <div class="wrap">
-    <span class="selo">Fabricação 100% nacional desde 1995</span>
-    <h1 id="titulo">Relés automotivos e industriais com tecnologia nacional</h1>
-    <p>Relés certificados, robustos e precisos para veículos leves, pesados e sistemas industriais. A ARPE desenvolve e fabrica relés de alta qualidade para o mercado automotivo e industrial.</p>
-    <div class="acoes">
-      <!-- CONFIRMAR com o Joao: numero do WhatsApp (ver LEIA-ME, contato 1) -->
-      <a class="btn btn-wa" href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Falar no WhatsApp</a>
-      <a class="btn btn-sec" href="#catalogos">Baixar catálogo</a>
+    <div class="texto">
+      <span class="selo">Fabricação 100% Nacional desde 1995</span>
+      <h1 id="titulo">Relés automotivos e industriais com <span>tecnologia nacional</span></h1>
+      <p class="lead">Relés certificados, robustos e precisos para veículos leves, pesados e sistemas industriais.</p>
+      <p class="apoio">A ARPE desenvolve e fabrica relés de alta qualidade para o mercado automotivo e industrial.</p>
+      <div class="acoes">
+        <a class="btn btn-vermelho" href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-contorno" href="#catalogos">Baixar Catálogo</a>
+      </div>
+      <p class="nota">* A ARPE direciona para revendedores autorizados em todo o Brasil</p>
+    </div>
+    <div class="vitrine" aria-label="Alguns produtos ARPE">
+      <figure><img src="assets/fotos/RA1412S.jpg" width="300" height="300" alt="Relé auxiliar 4 terminais 12V 40A, código RA1412S"><figcaption>RA1412S</figcaption></figure>
+      <figure><img src="assets/fotos/YA303H-48V-1.png" width="300" height="300" alt="Relé industrial 48VDC NA/NF 15A selado, código YA303H"><figcaption>YA303H</figcaption></figure>
+      <figure><img src="assets/fotos/RT81S.jpg" width="300" height="300" alt="Relé automático de farol 12V com suporte, código RT81S"><figcaption>RT81S</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="produtos" aria-labelledby="t-produtos">
+<section id="produtos" class="centro" aria-labelledby="t-produtos">
   <div class="wrap">
-    <h2 id="t-produtos">Linhas de produto</h2>
+    <span class="etiqueta et-vermelho">Produtos</span>
+    <h2 id="t-produtos">Linhas de Produto</h2>
     <p class="sub">Relés, módulos, sirenes e buzzers para veículos leves, pesados e aplicações industriais. Para saber qual peça atende a sua aplicação, fale com a nossa equipe.</p>
     <div class="linhas">
       <article class="cartao">
@@ -186,6 +315,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </article>
       <article class="cartao">
         <h3>Linha Industrial</h3>
+        <h4>Categorias</h4>
         <ul class="tags">
           <li>Relés Industriais</li><li>Buzzers</li><li>Sirenes</li><li>Sensores</li><li>Alto-falantes e Microfones</li><li>Transmissores e Receptores</li>
         </ul>
@@ -199,85 +329,88 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="qualidade" class="cinza" aria-labelledby="t-qualidade">
-  <div class="wrap duas">
-    <div>
-      <h2 id="t-qualidade">Qualidade certificada</h2>
-      <p class="sub">A ARPE é certificada ISO 9001:2015 e IATF 16949 nas unidades de São Paulo (SP) e Santa Rita do Sapucaí (MG). As certificações são emitidas pela Bureau Veritas Certification.</p>
-      <div class="cert" aria-label="Certificações">
-        <span>ISO 9001:2015</span><span>IATF 16949</span>
-      </div>
+<section id="qualidade" class="escuro centro" aria-labelledby="t-qualidade">
+  <div class="wrap">
+    <span class="etiqueta et-escura">Por que ARPE?</span>
+    <h2 id="t-qualidade">Diferenciais e Qualidade</h2>
+    <p class="sub">A ARPE é certificada ISO 9001:2015 e IATF 16949 nas unidades de São Paulo (SP) e Santa Rita do Sapucaí (MG). As certificações são emitidas pela Bureau Veritas Certification.</p>
+    <div class="difs">
+      <div class="dif"><span class="icone" aria-hidden="true">Q</span><div><h3>Qualidade Certificada</h3><p>Certificações ISO 9001:2015 e IATF 16949.</p></div></div>
+      <div class="dif"><span class="icone" aria-hidden="true">BR</span><div><h3>Capital 100% Nacional</h3><p>Empresa brasileira, com fabricação nacional desde 1995.</p></div></div>
+      <div class="dif"><span class="icone" aria-hidden="true">R</span><div><h3>Rede de Revendedores</h3><p>Rede de revendedores em todo o Brasil.</p></div></div>
+      <div class="dif"><span class="icone" aria-hidden="true">S</span><div><h3>Suporte Especializado</h3><p>Equipe técnica para ajudar na especificação e na solução de problemas.</p></div></div>
     </div>
-    <div class="cartao">
-      <h3>Por que ARPE</h3>
-      <ul>
-        <li>Empresa brasileira, com fabricação nacional desde 1995.</li>
-        <li>Rede de revendedores em todo o Brasil.</li>
-        <li>Equipe técnica para ajudar na especificação e na solução de problemas.</li>
-      </ul>
+    <div class="certs" aria-label="Certificações">
+      <div><p style="margin:0"><strong>ISO 9001:2015</strong><span>Gestão da Qualidade</span></p></div>
+      <div><p style="margin:0"><strong>IATF 16949</strong><span>Qualidade Automotiva</span></p></div>
     </div>
   </div>
 </section>
 
-<section id="catalogos" aria-labelledby="t-catalogos">
+<section id="catalogos" class="claro centro" aria-labelledby="t-catalogos">
   <div class="wrap">
+    <span class="etiqueta et-cinza">Documentação</span>
     <h2 id="t-catalogos">Catálogos</h2>
     <p class="sub">Baixe o catálogo com as especificações técnicas. Se precisar de outro catálogo, peça pelos nossos canais.</p>
-    <div class="cartao baixar">
-      <div>
+    <div class="cats">
+      <div class="cat destaque">
+        <span class="doc" aria-hidden="true">PDF</span>
         <h3>Catálogo Automotivo 2023</h3>
-        <p style="margin:0;color:var(--suave)">PDF, cerca de 23 MB</p>
+        <p>Linha automotiva, com especificações técnicas.</p>
+        <a class="btn" href="assets/catalogos/Catalogo-Automotivo-2023.pdf" download>Baixar Catálogo</a>
+        <small>Arquivo PDF, cerca de 24 MB</small>
       </div>
-      <a class="btn btn-sec" href="assets/catalogos/Catalogo-Automotivo-2023.pdf" download>Baixar PDF</a>
-    </div>
-    <div class="cartao baixar" style="margin-top:16px">
-      <div>
+      <div class="cat">
+        <span class="doc" aria-hidden="true">PDF</span>
         <h3>Catálogo Industrial 2023</h3>
-        <p style="margin:0;color:var(--suave)">Envio pelo WhatsApp ou por e-mail</p>
+        <p>Peça pelos nossos canais.</p>
+        <a class="btn btn-azul" href="#contato">Pedir Catálogo</a>
+        <small>Atendimento pelos canais de contato</small>
       </div>
-      <a class="btn btn-sec" href="#contato">Pedir catálogo</a>
     </div>
   </div>
 </section>
 
-<section id="onde-comprar" class="cinza" aria-labelledby="t-comprar">
+<section id="onde-comprar" class="cinza centro" aria-labelledby="t-comprar">
   <div class="wrap">
-    <h2 id="t-comprar">Onde comprar e representantes</h2>
-    <p class="sub">A ARPE direciona para revendedores autorizados em todo o Brasil. Fale com a gente e indicamos o revendedor ou o representante da sua região.</p>
-    <div class="acoes" style="display:flex;gap:12px;flex-wrap:wrap">
-      <!-- CONFIRMAR com o Joao: numero do WhatsApp (ver LEIA-ME, contato 1) -->
-      <a class="btn btn-wa" href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20quero%20saber%20onde%20comprar%20na%20minha%20regi%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
-      <a class="btn btn-sec" href="tel:+551129428087">Ligar (11) 2942-8087</a>
+    <span class="etiqueta et-vermelho">Revendedores</span>
+    <h2 id="t-comprar">Onde Comprar</h2>
+    <p class="sub">A ARPE direciona para revendedores autorizados em todo o Brasil. Fale com a gente.</p>
+    <div class="passos">
+      <div class="passo"><div class="bola" aria-hidden="true">1</div><span class="pilula">Passo 1</span><h3>Fale com a ARPE</h3><p>WhatsApp, telefone ou e-mail.</p></div>
+      <div class="passo"><div class="bola" aria-hidden="true">2</div><span class="pilula">Passo 2</span><h3>Conte o que precisa</h3><p>Produto e cidade.</p></div>
+      <div class="passo"><div class="bola" aria-hidden="true">3</div><span class="pilula">Passo 3</span><h3>Revenda autorizada</h3><p>Revendedores autorizados em todo o Brasil.</p></div>
+    </div>
+    <div class="caixa-comprar">
+      <h3>Buscar Revendedor</h3>
+      <div class="acoes">
+        <a class="btn btn-vermelho" href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20quero%20saber%20onde%20comprar%20na%20minha%20regi%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+        <a class="btn btn-claro" href="tel:+551129428087">Ligar (11) 2942-8087</a>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="contato" aria-labelledby="t-contato">
-  <div class="wrap">
-    <h2 id="t-contato">Fale com a gente</h2>
-    <p class="sub">Nossa equipe está pronta para ajudar com especificações, dúvidas e suporte técnico.</p>
-    <div class="contato">
-      <div class="cartao">
-        <p class="rot">WhatsApp</p>
-        <!-- CONFIRMAR com o Joao: numero do WhatsApp (ver LEIA-ME, contato 1) -->
-        <p><a href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">(11) 91307-5779</a></p>
-      </div>
-      <div class="cartao">
-        <p class="rot">Telefone</p>
-        <p><a href="tel:+551129428087">(11) 2942-8087</a></p>
-        <p style="color:var(--suave)">Segunda a sexta, das 8h às 18h</p>
-      </div>
-      <div class="cartao">
-        <p class="rot">E-mail</p>
-        <!-- CONFIRMAR com o Joao: caixa de e-mail (ver LEIA-ME, contato 3) -->
-        <p><a href="mailto:contato@arpe.com.br">contato@arpe.com.br</a></p>
-      </div>
-      <div class="cartao">
-        <p class="rot">Matriz, São Paulo</p>
-        <!-- CONFIRMAR com o Joao: endereco da matriz (ver LEIA-ME, contato 4) -->
-        <p>Rua Taitinga, 110, 2º andar<br>Vila Lais, São Paulo, SP<br>CEP 03612-030</p>
-        <p class="rot" style="margin-top:14px">Fábrica, Minas Gerais</p>
-        <p>Centro Empresarial Pref. Paulo Frederico de Toledo, 140/150<br>Santa Rita do Sapucaí, MG<br>CEP 37540-000</p>
+  <div class="wrap contato">
+    <div>
+      <span class="etiqueta et-ouro">Fale Conosco</span>
+      <h2 id="t-contato">Contato e Suporte</h2>
+      <p class="sub">Fale com a ARPE pelos canais abaixo.</p>
+      <ul class="itens">
+        <li><span class="icone" aria-hidden="true">TEL</span><div><strong>Telefone</strong><p><a href="tel:+551129428087">(11) 2942-8087</a><br>Segunda a sexta, das 8h às 18h</p></div></li>
+        <li><span class="icone" aria-hidden="true">@</span><div><strong>E-mail</strong><p><a href="mailto:contato@arpe.com.br">contato@arpe.com.br</a></p></div></li>
+        <li><span class="icone" aria-hidden="true">SP</span><div><strong>Matriz, São Paulo</strong><p>Rua Taitinga, 110, 2º andar<br>Vila Lais, São Paulo, SP, CEP 03612-030</p></div></li>
+        <li><span class="icone" aria-hidden="true">MG</span><div><strong>Fábrica, Minas Gerais</strong><p>Centro Empresarial Pref. Paulo Frederico de Toledo, 140/150<br>Santa Rita do Sapucaí, MG, CEP 37540-000</p></div></li>
+      </ul>
+    </div>
+    <div class="cartao-contato">
+      <h3>WhatsApp</h3>
+      <p><a href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">(11) 91307-5779</a></p>
+      <div class="acoes">
+        <a class="btn btn-vermelho" href="https://wa.me/5511913075779?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ARPE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-claro" href="tel:+551129428087">Ligar (11) 2942-8087</a>
+        <a class="btn btn-claro" href="mailto:contato@arpe.com.br">Enviar e-mail</a>
       </div>
     </div>
   </div>
@@ -286,8 +419,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Arpe Indústria Eletrônica Ltda. Desde 1995 desenvolvendo e fabricando relés com tecnologia nacional.</span>
-    <a href="https://www.instagram.com/arpe.ind/" target="_blank" rel="noopener">Instagram @arpe.ind</a>
+    <div class="rodape">
+      <div>
+        <span class="logo-claro"><img src="assets/logo-arpe-topo.png" width="323" height="107" loading="lazy" alt="ARPE"></span>
+        <p>Desde 1995 desenvolvendo e fabricando relés com tecnologia nacional.</p>
+      </div>
+      <div>
+        <h3>Produtos</h3>
+        <ul><li><a href="#produtos">Linha Automotiva</a></li><li><a href="#produtos">Linha Industrial</a></li><li><a href="#catalogos">Catálogos</a></li></ul>
+      </div>
+      <div>
+        <h3>Empresa</h3>
+        <ul><li><a href="#qualidade">Qualidade e Certificações</a></li><li><a href="#onde-comprar">Revendedores</a></li><li><a href="https://www.instagram.com/arpe.ind/" target="_blank" rel="noopener">Instagram @arpe.ind</a></li></ul>
+      </div>
+      <div>
+        <h3>Suporte</h3>
+        <ul><li><a href="#contato">Contato</a></li><li><a href="#onde-comprar">Onde Comprar</a></li><li><a href="tel:+551129428087">(11) 2942-8087</a></li></ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Arpe Indústria Eletrônica Ltda. Todos os direitos reservados.</span>
+      <span>Fabricação 100% nacional desde 1995</span>
+    </div>
   </div>
 </footer>
 </body>
